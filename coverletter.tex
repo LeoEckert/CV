@@ -1,0 +1,72 @@
+%-------------------------
+% Cover Letter in LaTeX
+% Classic business-letter layout
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{11pt}
+
+\pdfgentounicode=1
+
+\begin{document}
+\small
+
+%----------SENDER-----------
+{\raggedright
+Leonard Eckert \\
+Nekv\"agen 35 lgh 1011 \\
+163 57 Sp\r{a}nga
+\par}
+
+\vspace{18pt}
+
+%----------RECIPIENT-----------
+{\raggedright
+SAP Sweden \\
+Recruiting Team \\
+Stockholm
+\par}
+
+\vspace{18pt}
+
+\hfill\today
+
+\vspace{18pt}
+
+\textbf{Application: AI Student, Solution Advisory}
+
+\vspace{6pt}
+
+Dear Recruiting Team,
+
+I am applying for the AI Student role in the Solution Advisory team in Stockholm. I recently met Johan Dohlvik at the SAP Career Ignite event, and our conversation about the team's work made me want to apply directly.
+
+I build agentic AI prototypes hands-on, most recently an agent-based demo on WatsonX Orchestrate for partner enablement during an IBM internship, and I already have direct experience with SAP itself from a SASPF project for the German Navy. I would welcome the opportunity to bring that mix of AI experimentation and customer-facing work to your team.
+
+I would welcome the opportunity to discuss my application further.
+
+\vspace{18pt}
+
+{\raggedright
+Best regards, \\
+Leonard Eckert
+\par}
+
+\end{document}
